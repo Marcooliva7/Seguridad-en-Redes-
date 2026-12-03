@@ -2,7 +2,7 @@
 Our flag printing service has started glitching!
 ## Solución
 ```
-academy{digital_plumb3r_b7d8A6ea}
+academy{gl17ch_m3_n07_3881dce3}
 ```
 
 ## Notas Adicionales

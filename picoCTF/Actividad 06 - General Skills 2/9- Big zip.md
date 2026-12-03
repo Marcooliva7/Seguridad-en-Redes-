@@ -3,7 +3,7 @@ Unzip this archive and find the flag.
 
 ## Solución
 ```
-academy{base64_n3st3d_dic0d!n8_d0wnl04d3d_c7808bff}
+academy{gr3p_15_m4g1c_ef8790dc}
 ```
 
 ## Notas Adicionales

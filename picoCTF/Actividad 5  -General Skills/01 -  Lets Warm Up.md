@@ -3,7 +3,7 @@ Si te dijera que una palabra empieza con 0x70 en hexadecimal, ¿con qué valor e
 ## Solución
 ```
 Entrar al sitio web rapidtables: 
-- PicoCFT{p}
+ academy{p}
 ```
 ## Notas Adicionales
 Siempre hay que tener en cuenta el formato de la bandera para que sea aceptado

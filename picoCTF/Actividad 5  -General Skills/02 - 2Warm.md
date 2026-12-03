@@ -7,7 +7,7 @@ Pista: Submit your answer in our competition's flag format. For example, if your
 bin(42)
 '0b101010'
 
-- picoCTF{101010}
+- academy{101010}
 ```
 ## Notas Adicionales
 - bin {} es una función de Python que convierte un número entero a decimal

@@ -8,7 +8,6 @@ Use ssh to connect to this server:
 Instance.
 ## Solución
 ```
-XlayersCeboso-academy@webshell:~$ ssh -p 60689 picoplayer@saturn.picoctf.net
 The authenticity of host '[saturn.picoctf.net]:60689 ([13.59.203.175]:60689)' can't be established.
 ED25519 key fingerprint is SHA256:dMTscRrUiURy7uMu5eGWwEKdd2FzqLzx6LfWhssWnNQ.
 This key is not known by any other names
